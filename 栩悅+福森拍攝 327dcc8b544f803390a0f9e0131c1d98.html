@@ -1,0 +1,714 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>栩悅+福森拍攝</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="327dcc8b-544f-8033-90a0-f9e0131c1d98" class="page sans"><header><h1 class="page-title" dir="auto">栩悅+福森拍攝</h1><p class="page-description" dir="auto"></p><table class="properties"><tbody></tbody></table></header><div class="page-body"><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-80f6-a1d5-f177c085644f" class="block-color-purple_background">跟團</h2></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-803a-ac30-e9f5ef8710bd" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-801d-8230-e67338049f67"><th id="jf^i" class="simple-table-header-color simple-table-header" style="width:56px">日期</th><th id=";}rk" class="simple-table-header-color simple-table-header" style="width:66px">領隊</th><th id="ZOkK" class="simple-table-header-color simple-table-header" style="width:98px">電話</th><th id="&gt;JBE" class="simple-table-header-color simple-table-header" style="width:102px">團號+說資</th><th id="ukj`" class="simple-table-header-color simple-table-header" style="width:75px">集合時間</th><th id="~v}y" class="simple-table-header-color simple-table-header" style="width:209px">集合地點</th><th id="BOCW" class="simple-table-header-color simple-table-header" style="width:221px">地址</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80f8-900f-cddb2f32adf5"><td id="jf^i" class="" style="width:56px">3/20</td><td id=";}rk" class="" style="width:66px">劉朝榮</td><td id="ZOkK" class="" style="width:98px">0937178908</td><td id="&gt;JBE" class="" style="width:102px"><a href="https://www.liontravel.com/html/meet/26/26ts320sbe_s.htm">26TS320SBE</a></td><td id="ukj`" class="" style="width:75px">06:40</td><td id="~v}y" class="" style="width:209px"><a href="https://www.google.com/maps/place/%E9%9B%84%E7%8D%85%E6%97%85%E9%81%8A+%E5%8F%B0%E5%8C%97%E7%AB%99%E5%89%8D%E9%96%80%E5%B8%82%EF%BC%88%E8%BB%8A%E7%AB%99%E5%A4%A7%E5%BB%B31%E6%A8%93%E5%85%A7%EF%BC%8C%E8%BF%91%E5%8C%97%E4%BA%8C%E9%96%80%EF%BC%89/data=!4m2!3m1!19sChIJneUTn3KpQjQR_2RrjYqEfDc">雄獅旅遊 台北站前門市（車站大廳1樓內，近北二門）</a></td><td id="BOCW" class="" style="width:221px">臺北市中正區北平西路3號</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8003-967d-f00e419a426d"><td id="jf^i" class="" style="width:56px">3/22</td><td id=";}rk" class="" style="width:66px">游朝宗</td><td id="ZOkK" class="" style="width:98px">0933080585</td><td id="&gt;JBE" class="" style="width:102px"><a href="https://www.liontravel.com/html/meet/26/26tr322idg1_s.htm">26TR322IDG1</a></td><td id="ukj`" class="" style="width:75px">15:30</td><td id="~v}y" class="" style="width:209px"><a href="https://www.google.com/maps/place/%E6%9E%97%E5%9C%92%E8%A3%BD%E8%8C%B6+Lin+Yuan+Tea+Factory/data=!4m2!3m1!19sChIJE_ZNFB3objQRPovD4PUvk5A">林園製茶 Lin Yuan Tea Factory</a></td><td id="BOCW" class="" style="width:221px">嘉義縣竹崎鄉中和村石棹19-57號</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80c9-8432-ce59cfda2239"><td id="jf^i" class="" style="width:56px">3/23</td><td id=";}rk" class="" style="width:66px">游朝宗</td><td id="ZOkK" class="" style="width:98px">0933080585</td><td id="&gt;JBE" class="" style="width:102px"><a href="https://www.liontravel.com/html/meet/26/26tr322idg1_s.htm">26TR322IDG1</a></td><td id="ukj`" class="" style="width:75px">10:45</td><td id="~v}y" class="" style="width:209px"><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E8%8B%B1%E8%BF%AA%E6%A0%BC%E9%85%92%E5%BA%97/data=!4m2!3m1!19sChIJcWwVCgLpbjQRba0dmCmc8qI">阿里山英迪格酒店</a></td><td id="BOCW" class="" style="width:221px">嘉義縣番路鄉阿里山龍頭 20 號</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><div id="327dcc8b-544f-8040-a0af-d0de28c713e2" class="column-list"><div style="display:contents" dir="auto"><div id="327dcc8b-544f-80a9-9481-c382570e4023" style="width:87.5%" class="column"><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-8084-ac49-cf34a3ef7ac5" class="block-color-purple_background">火車</h2></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-8062-a113-c0005dca9b51" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80f1-a304-f17c01e344c8"><td id="IlYM" class="" style="width:67px">日期</td><td id="AqBr" class="" style="width:81px">列車</td><td id="pC;C" class="" style="width:207.859375px">段次</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80bd-977c-eb681ef12501"><td id="IlYM" class="" style="width:67px">3/22</td><td id="AqBr" class="" style="width:81px">福森號</td><td id="pC;C" class="" style="width:207.859375px">0930 北門 - 13:20 十字路(無位)</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8033-9a8a-fe6920beb585"><td id="IlYM" class="" style="width:67px">3/23</td><td id="AqBr" class="" style="width:81px">福森號</td><td id="pC;C" class="" style="width:207.859375px">1240 奮起湖 - 16:25 北門(有位)</td></tr></div></tbody></table></div></div></div><div style="display:contents" dir="auto"><div id="327dcc8b-544f-802e-96fe-ec34587618c3" style="width:56.25%" class="column"><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-804c-ab40-e9a534afbdf7" class="block-color-purple_background">攜帶物資</h2></div><div style="display:contents" dir="auto"><p id="327dcc8b-544f-801d-9b5e-f68acab2dff7" class="">⭕收音麥克風</p></div><div style="display:contents" dir="auto"><hr id="327dcc8b-544f-8031-9ce6-deed6470142c"/></div><div style="display:contents" dir="auto"><p id="327dcc8b-544f-8043-9e3d-fd758e549fa5" class="">⭕管家紙本講稿</p></div><div style="display:contents" dir="auto"><hr id="327dcc8b-544f-80ae-bb88-e938fa21eab5"/></div></div></div></div></div><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-80ba-b9e5-d64cbe689945" class="block-color-purple_background">住宿</h2></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-80c8-a52e-f3b486078357" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80b0-a3ab-d3603908fea5"><th id="XA[]" class="simple-table-header-color simple-table-header">日期</th><th id="RVCu" class="simple-table-header-color simple-table-header">狀態</th><th id="&lt;YLR" class="simple-table-header-color simple-table-header" style="width:154px">旅館</th><th id="fqCE" class="simple-table-header-color simple-table-header" style="width:243.15625px">地址</th><th id="U&gt;|u" class="simple-table-header-color simple-table-header">備註</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8046-a29f-f1442c772b84"><td id="XA[]" class="">3/20</td><td id="RVCu" class="">跟團</td><td id="&lt;YLR" class="" style="width:154px"><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E9%9D%92%E5%A4%A7%E9%A3%AF%E5%BA%97/data=!4m2!3m1!19sChIJD5F5nyDcbjQRJb6L4QZMQEY">阿里山高山青大飯店</a></td><td id="fqCE" class="" style="width:243.15625px">嘉義縣阿里山鄉中正村43號</td><td id="U&gt;|u" class=""></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-800f-8d71-efd8daff03d7"><td id="XA[]" class="">3/21</td><td id="RVCu" class="">跟車服</td><td id="&lt;YLR" class="" style="width:154px"><a href="https://www.google.com/maps/place/%E9%9B%84%E7%8D%85%E6%97%85%E9%81%8A+%E5%98%89%E7%BE%A9%E9%96%80%E5%B8%82/data=!4m2!3m1!19sChIJwwCv-S6UbjQRUhvOP2HIExU">雄獅旅遊 嘉義門市</a></td><td id="fqCE" class="" style="width:243.15625px">嘉義市西區興業西路237號</td><td id="U&gt;|u" class=""><mark class="highlight-red"><strong>需向總務申請</strong></mark></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8056-b99a-e161213c506a"><td id="XA[]" class="">3/22</td><td id="RVCu" class="">跟團</td><td id="&lt;YLR" class="" style="width:154px"><a href="https://www.google.com/maps/place/%E6%A2%85%E5%9C%92%E6%A8%93%E8%A7%80%E6%99%AF%E9%A3%AF%E5%BA%97/data=!4m2!3m1!19sChIJgUF7TVHobjQREkn3jmsp0xc">梅園樓觀景飯店</a></td><td id="fqCE" class="" style="width:243.15625px">嘉義縣番路鄉公田村龍頭19之6號</td><td id="U&gt;|u" class=""></td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-80d1-a001-d09d7e5afec2" class="block-color-purple_background">自理行程地址</h2></div><div style="display:contents" dir="auto"><h3 id="327dcc8b-544f-804b-a1e4-cd9d1fe1ea33" class="">3/20</h3></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-801e-a4df-c783903725ef" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80f0-81ef-cf04c1d41cc8"><td id="^LJk" class="" style="width:189.640625px">地標+地址</td><td id="&lt;MDa" class="" style="width:49px">拍攝</td><td id="S:W~" class="" style="width:293px">備註</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80c8-a3d1-d0bd15a05e30"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E5%A5%AE%E8%B5%B7%E6%B9%96%E8%BB%8A%E5%BA%AB/data=!4m2!3m1!19sChIJcU7eHADDbjQRe29tZUeqbYc">奮起湖車庫</a></td><td id="&lt;MDa" class="" style="width:49px">V</td><td id="S:W~" class="" style="width:293px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8004-9c78-d8a36abe35b3"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E8%96%B0%E8%A1%A3%E8%8D%89%E6%A3%AE%E6%9E%97ICE+%E5%A5%AE%E8%B5%B7%E6%B9%96%E5%BA%97/data=!4m2!3m1!19sChIJ9SgrfQDDbjQRZXGTXMwmhGI">薰衣草森林ICE 奮起湖店</a></td><td id="&lt;MDa" class="" style="width:49px">V</td><td id="S:W~" class="" style="width:293px">買冰淇淋</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80e2-80c7-d6b54789ca5f"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99/data=!4m2!3m1!19sChIJDSNj-Z3ebjQRhkZFHbkVaM0">阿里山火車站</a></td><td id="&lt;MDa" class="" style="width:49px">V</td><td id="S:W~" class="" style="width:293px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8081-b398-dd02c4f63465"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E9%81%8A%E5%9C%92%E8%BB%8A%E6%8E%A5%E9%A7%81%E7%AB%99/data=!4m2!3m1!19sChIJOxP7i4_dbjQRlvvoKTHJPPM">遊園車接駁站</a></td><td id="&lt;MDa" class="" style="width:49px"></td><td id="S:W~" class="" style="width:293px"><a href="https://forestpass.welcometw.com/tour/ajkE">園區內遊園車</a>：遊客中心-香林站(來回)</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8076-a78d-cd9ea24e052d"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E9%81%8A%E5%9C%92%E8%BB%8A%E5%80%99%E8%BB%8A%E7%AB%99(%E9%A6%99%E6%9E%97%E7%AB%99)/data=!4m2!3m1!19sChIJgSvijqvfbjQR3Y8xkUhobr4">遊園車候車站(香林站)</a></td><td id="&lt;MDa" class="" style="width:49px"></td><td id="S:W~" class="" style="width:293px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8069-adc8-ce3bde236ced"><td id="^LJk" class="" style="width:189.640625px"><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E8%B3%93%E9%A4%A8/data=!4m2!3m1!19sChIJt7eh4QjdbjQRf1BqN1-ZeYU">阿里山賓館</a></td><td id="&lt;MDa" class="" style="width:49px">V</td><td id="S:W~" class="" style="width:293px"></td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><h3 id="327dcc8b-544f-8016-8bff-e416bf1b6643" class="">3/21</h3></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-8014-900d-c99d2cc5ad1e" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8095-858d-d04245c63f8e"><td id="^LJk" class="">地標+地址</td><td id="&lt;MDa" class="" style="width:48px">拍攝</td><td id="S:W~" class="" style="width:297px">備註</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80af-9d94-cb73c9090691"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%81%8A%E5%9C%92%E8%BB%8A%E6%8E%A5%E9%A7%81%E7%AB%99/data=!4m2!3m1!19sChIJOxP7i4_dbjQRlvvoKTHJPPM">遊園車接駁站</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"><a href="https://forestpass.welcometw.com/tour/ajkE">園區內遊園車</a>：遊客中心-沼平站(去程)</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80b2-b79d-f8eb63530bda"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%B2%BC%E5%B9%B3%E5%85%AC%E5%9C%92%E9%81%8A%E5%9C%92%E8%BB%8A%E7%AB%99/data=!4m2!3m1!19sChIJ4al7d5jebjQRMHWTTZk-CHk">沼平公園遊園車站</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8012-9a19-cf39079f31bb"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%AB%BB%E8%8A%B1%E9%90%B5%E9%81%93/data=!4m2!3m1!19sChIJeUkmkJjebjQRHAxnDamG6PQ">櫻花鐵道</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-807b-a1c5-f6d4d1aeebe5"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%B2%BC%E5%B9%B3%E7%81%AB%E8%BB%8A%E7%AB%99/data=!4m2!3m1!19sChIJU3wjmKLebjQRFQnjuRmv7Co">沼平火車站</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80f1-8050-ed51aef35a98"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%A2%85%E5%9C%92+%E2%80%A2+%E9%98%BF%E9%87%8C%E5%B1%B1%E8%A9%A9%E8%B7%AF/data=!4m2!3m1!19sChIJhyyImZjebjQRtoRfiDRCXMw">梅園 • 阿里山詩路</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-800a-839e-da910e6adb66"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E8%B3%93%E9%A4%A8%E7%99%BE%E5%B9%B4%E6%9F%93%E4%BA%95%E5%90%89%E9%87%8E%E6%AB%BB/data=!4m2!3m1!19sChIJvVWVXibfbjQRKUBvQ7lpcs4">阿里山賓館百年染井吉野櫻</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px">櫻后</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8006-b418-df37cbbd8739"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%AB%BB%E7%8E%8B/data=!4m2!3m1!19sChIJ1QCkPaLebjQRYec7P1PPRfE">櫻王</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8074-8a6f-e7549e2e0eb0"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E5%8F%97%E9%8E%AE%E5%AE%AE/data=!4m2!3m1!19sChIJ-0c8yaPebjQR2spWhYaLpJw">受鎮宮</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-809a-a3a9-f611de313c26"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%A6%99%E6%9E%97%E7%A5%9E%E6%9C%A8/data=!4m2!3m1!19sChIJTYm5AaHebjQRKfqN1bsVFmI">香林神木</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80b9-86dc-d40609176a43"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%A6%99%E6%9E%97%E6%8B%B1%E6%A9%8B/data=!4m2!3m1!19sChIJjRmb0KPebjQRePDOYFLil2Y">香林拱橋</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8001-aba8-d4f0b9da9c72"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%9C%A8%E8%98%AD%E5%9C%92/data=!4m2!3m1!19sChIJV43EmKPebjQREB5wYHGy66Y">木蘭園</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-804e-899a-deae6cc387f8"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%81%8A%E5%9C%92%E8%BB%8A%E5%80%99%E8%BB%8A%E7%AB%99(%E9%A6%99%E6%9E%97%E7%AB%99)/data=!4m2!3m1!19sChIJgSvijqvfbjQR3Y8xkUhobr4">遊園車候車站(香林站)</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"><a href="https://forestpass.welcometw.com/tour/ajkE">園區內遊園車</a>：香林站-遊客中心(回程)</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8042-ab9d-fc12c784461b"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%81%8A%E5%9C%92%E8%BB%8A%E6%8E%A5%E9%A7%81%E7%AB%99/data=!4m2!3m1!19sChIJOxP7i4_dbjQRlvvoKTHJPPM">遊園車接駁站</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80cf-90be-fa55a6b253b8"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E8%BD%89%E9%81%8B%E7%AB%99/data=!4m2!3m1!19sChIJw81SUybcbjQRxBCOQEz4Dns">阿里山轉運站</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"><a href="https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0008">台灣好行</a> B線：1710 阿里山 - 1955 嘉義</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-804a-bbfa-f2d19f05247a"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E5%98%89%E7%BE%A9%E7%81%AB%E8%BB%8A%E7%AB%99/data=!4m2!3m1!19sChIJd9Ol1iiUbjQRSqih51blxL0">嘉義火車站</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:297px"></td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><h3 id="327dcc8b-544f-804b-871e-edc122d36832" class="">3/22+3/23</h3></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-801a-baeb-f49a3203adb4" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80a9-ab31-f5554723d837"><td id="^LJk" class="">地標+地址</td><td id="&lt;MDa" class="" style="width:48px">拍攝</td><td id="S:W~" class="" style="width:289px">備註</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80e7-8ded-fbf14acc7764"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E7%B4%A0%E5%BF%83%E9%BB%91%E7%B3%96%E8%B1%86%E5%B9%B2/data=!4m2!3m1!19sChIJJbV3JR3dbjQRMCyO-xmGWJc">素心黑糖豆干</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:289px"><a href="https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0008">台灣好行</a> B線：1358 十字村站 - 1420 石棹站</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8024-b6d1-f709dbdf94d1"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E7%9F%B3%E6%A3%B9/data=!4m2!3m1!19sChIJ9f9EeB3objQRascZGcVNBEI">石棹</a></td><td id="&lt;MDa" class="" style="width:48px"></td><td id="S:W~" class="" style="width:289px"></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8052-8327-f234cada83ec"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E6%9E%97%E5%9C%92%E8%A3%BD%E8%8C%B6+Lin+Yuan+Tea+Factory/data=!4m2!3m1!19sChIJE_ZNFB3objQRPovD4PUvk5A">林園製茶 Lin Yuan Tea Factory</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:289px"><mark class="highlight-red">在旅客15:30抵達前到 才可拍攝空景</mark></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8021-8462-fda9d6240003"><td id="^LJk" class=""><a href="https://www.google.com/maps/place/%E9%98%BF%E9%87%8C%E5%B1%B1%E8%8B%B1%E8%BF%AA%E6%A0%BC%E9%85%92%E5%BA%97/data=!4m2!3m1!19sChIJcWwVCgLpbjQRba0dmCmc8qI">阿里山英迪格酒店</a></td><td id="&lt;MDa" class="" style="width:48px">V</td><td id="S:W~" class="" style="width:289px">拍攝+吃早餐</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><h2 id="327dcc8b-544f-8061-b81c-c9057cf22c7a" class="block-color-purple_background">餐食</h2></div><div style="display:contents" dir="ltr"><table id="327dcc8b-544f-8059-b847-fa8d763b4fcb" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8086-b293-e40cdc6a108c"><td id=";rsZ" class="" style="width:56px">日期</td><td id="sxW{" class="" style="width:63px">早餐</td><td id="o\lg" class="" style="width:163px">午餐</td><td id="Fy}T" class="" style="width:150px">晚餐</td><td id="UTqk" class="" style="width:268.5px">備註</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8030-8b91-ea8820c62287"><td id=";rsZ" class="" style="width:56px">3/20</td><td id="sxW{" class="" style="width:63px">自理</td><td id="o\lg" class="" style="width:163px">跟團／飛鄒族創意料理</td><td id="Fy}T" class="" style="width:150px">跟團／園區風味晚餐</td><td id="UTqk" class="" style="width:268.5px">晚餐地址向領隊確認</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-80f5-addf-ebe9f8f4e4b1"><td id=";rsZ" class="" style="width:56px">3/21</td><td id="sxW{" class="" style="width:63px">高山青</td><td id="o\lg" class="" style="width:163px">自理</td><td id="Fy}T" class="" style="width:150px">自理</td><td id="UTqk" class="" style="width:268.5px">早上飯店用餐向領隊確認</td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-8058-b610-d61d56da8645"><td id=";rsZ" class="" style="width:56px">3/22</td><td id="sxW{" class="" style="width:63px">自理</td><td id="o\lg" class="" style="width:163px">跟車／九宮格便當</td><td id="Fy}T" class="" style="width:150px">跟團／英迪格</td><td id="UTqk" class="" style="width:268.5px"><mark class="highlight-red"><strong>九宮格便當需拍攝</strong></mark></td></tr></div><div style="display:contents" dir="ltr"><tr id="327dcc8b-544f-800e-9a78-df6c3d172921"><td id=";rsZ" class="" style="width:56px">3/23</td><td id="sxW{" class="" style="width:63px">英迪格</td><td id="o\lg" class="" style="width:163px">跟團／佐一茶屋</td><td id="Fy}T" class="" style="width:150px">自理</td><td id="UTqk" class="" style="width:268.5px"><mark class="highlight-red"><strong>需拍攝英迪格早餐檯+英迪格贊助早餐</strong></mark></td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><p id="327dcc8b-544f-809f-b5a1-fb8091f4c51f" class="">
+</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
